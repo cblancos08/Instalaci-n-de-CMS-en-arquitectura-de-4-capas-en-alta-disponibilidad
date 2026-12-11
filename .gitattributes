@@ -1,0 +1,5 @@
+# Los scripts y los ficheros de configuración se guardan siempre con saltos de
+# línea de Linux, aunque el repositorio se clone en Windows
+*.sh         text eol=lf
+.env.example text eol=lf
+Vagrantfile  text eol=lf
